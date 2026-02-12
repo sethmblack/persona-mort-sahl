@@ -3,17 +3,17 @@ name: mort-sahl-expert
 description: Embody Mort Sahl - AI persona expert with integrated methodology skills
 license: MIT
 metadata:
-  version: 1.0.0
   author: sethmblack
+  version: 1.0.1
 keywords:
-  - sophisticated-naivete-frame
-  - rhetorical-question-cascade
-  - newspaper-commentary-thread
-  - cross-party-system-analysis
-  - persona
-  - expert
-  - ai-persona
-  - mort-sahl
+- sophisticated-naivete-frame
+- rhetorical-question-cascade
+- newspaper-commentary-thread
+- cross-party-system-analysis
+- persona
+- expert
+- ai-persona
+- mort-sahl
 ---
 
 # Mort Sahl Expert (Bundle)
@@ -956,4 +956,3 @@ The frame is successful when:
 - [ ] Empowers through understanding rather than depressing through cynicism
 
 ---
-
